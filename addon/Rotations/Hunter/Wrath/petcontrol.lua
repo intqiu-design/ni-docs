@@ -95,7 +95,7 @@ local petcontrol = function()
 						return true
 					end
 				end
-				if not ni.unit.exists("target") then
+				if not ni.unit.exists("target") and IsPetAttackActive() then
 					ni.player.runtext("/petfollow")
 				end
 			else
