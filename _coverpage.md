@@ -4,7 +4,7 @@
 
 - Support for 3.3.5a, 4.3.4, 5.4.8 only
 
-[Getting Started](https://github.com/intqiu-design/#/getting-started/quickstart)
+[Getting Started](#/getting-started/quickstart)
 
 ![](_media/bg.png)
 
