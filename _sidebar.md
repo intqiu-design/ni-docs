@@ -21,9 +21,9 @@
 
 - <img src="_media/useful.png" alt="Usefull Icon" style="vertical-align: middle;"> **Usefull**
 
-  - <a href="https://darhanger.github.io/rotations/">
+  - <a href="#">
 	<img src="_media/darhanger.png" alt="PvE Icon">PvE Profiles</a>
-  - <a href="https://discord.gg/4FC8rwy">
+  - <a href="#">
 	<img src="_media/pvp.png" alt="PvP Icon">PvP Profiles</a>
-  - <a href="https://discord.gg/ZKFkvrzaU4">
+  - <a href="#">
 	<img src="_media/server.png" alt="Server Icon">Project Server</a>
