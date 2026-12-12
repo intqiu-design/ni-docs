@@ -163,4 +163,4 @@ ni.bootstrap.rotation("Warlock_Example", dynamicqueue, abilities, data)
 ```
 
 #### 8. Creating profile GUI:
-Please look at the examples [here](https://github.com/intqiu-design/wo/blob/main/addon/Rotations/Generic/GUIExample.lua)
+Please look at the examples [here](https://github.com/intqiu-design/ni-docs/blob/main/addon/Rotations/Generic/GUIExample.lua)
