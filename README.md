@@ -15,7 +15,7 @@ Profile Framework for **World of Warcraft** and its older expansions.
 
 ##  🛠️ How to?
 
-See the [Quick start](https://intqiu-design.github.io/wo/#/getting-started/quickstart) guide for more details.
+See the [Quick start](https://intqiu-design.github.io/ni-docs/#/getting-started/quickstart) guide for more details.
 
 ##  🪙 Features
 
